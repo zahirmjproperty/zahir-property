@@ -4490,7 +4490,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0078",
-    "title": "Savanna Suites Southville, Bangi (Sewa)",
+    "title": "Savanna Suites Southville Bangi — Untuk Disewa RM2,000",
     "type": "Apartmen",
     "location": "Savanna Suites, Blok C2, Tingkat 11, Southville City, Bangi, Selangor",
     "state": "Selangor",
@@ -4514,7 +4514,7 @@ window.LISTINGS = [
       "Sedia masuk (intake 4 Februari 2026)"
     ],
     "pelan": [],
-    "description": "Service residence corner unit di Savanna Suites, Blok C2, Tingkat 11, Southville City, Bangi (Selangor) untuk disewa RM2,000 sebulan. Keluasan 1,017 sqft dengan 3 bilik tidur dan 2 bilik air, dilengkapi balkoni dan 2 tempat letak kereta. Status Freehold, Bumi lot, intake 4 Februari 2026. Kemudahan kondominium termasuk kolam renang, gimnasium, jacuzzi, reflexology park, dewan serbaguna, taman permainan, kawasan BBQ dan yoga deck. Berhampiran 7-Eleven, 99 Speedmart, kedai makan, klinik dan farmasi, sekolah serta universiti, dengan akses ke lebuh raya MEX, SILK, SKVE, LEKAS dan ELITE.",
+    "description": "Savanna Suites (Savanna Executive Suite), Southville City, Bangi — untuk disewa RM2,000 sebulan. Corner unit Blok C2, Tingkat 11, 1,017 kaki persegi, 3 bilik tidur, 2 bilik air, balkoni dan 2 tempat letak kereta, kira-kira RM1.97 sekaki persegi sebulan. Freehold, Bumi lot. Kemudahan: kolam renang, gimnasium, jacuzzi, dewan serbaguna, taman permainan, kawasan BBQ. Akses MEX, SILK, SKVE dan LEKAS.",
     "amenities": [
       "Corner unit",
       "Balkoni",
@@ -5646,7 +5646,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0096",
-    "title": "Double Storey Kasih Residence Setia Alamsari, Bangi",
+    "title": "Kasih Residence Setia Alamsari Bangi — Corner Lot Dijual",
     "type": "Rumah Teres 2 Tingkat",
     "location": "Setia Alamsari, Bangi, Selangor",
     "state": "Selangor",
@@ -5671,7 +5671,7 @@ window.LISTINGS = [
       "Dekat Bangi Avenue, Bandar Seri Putra, KUIS, USIM & UKM"
     ],
     "pelan": [],
-    "description": "Rumah teres 2 tingkat corner lot di Kasih Residence, Setia Alamsari, Bangi. Unit basic yang belum pernah diduduki (siap sekitar 2021) dengan tanah 4,217 sqft dan built-up 2,000 sqft. Menghadap selatan di lokasi cul-de-sac — tanah lapang, sesuai untuk keluarga. Terdiri daripada 4 bilik tidur dan 4 bilik air serta 1 bilik stor. Pegangan freehold, open lot, individual title dan kawasan gated & guarded 24 jam dengan security fee RM100 sebulan. Lokasi strategik berhampiran Bangi Avenue, Bandar Seri Putra, Bukit Mahkota dan Bangi Lama, dengan akses mudah ke lebuh raya LEKAS dan PLUS serta jarak dekat ke KUIS, USIM, UKM, UniKL MFI dan UNITEN.",
+    "description": "Rumah teres 2 tingkat corner lot di Kasih Residence, Setia Alamsari, Bangi — 4 bilik tidur, 4 bilik air, 1 bilik stor, built-up 2,000 kaki persegi di atas tanah 4,217 kaki persegi. Harga RM1.15 juta (kira-kira RM575 sekaki persegi binaan). Freehold, open lot, tajuk individu, kawasan gated & guarded 24 jam, yuran keselamatan RM100 sebulan. Menghadap selatan di hujung cul-de-sac; unit basic belum diduduki.",
     "amenities": [
       "Corner lot",
       "Cul-de-sac",
@@ -7845,7 +7845,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0129",
-    "title": "Residensi Damai, Bandar Teknologi Kajang — Level 12 (Tenanted)",
+    "title": "Residensi Damai Bandar Teknologi Kajang — 818 sqft Dijual",
     "type": "Apartmen",
     "location": "Residensi Damai, Bandar Teknologi Kajang, Selangor",
     "state": "Selangor",
@@ -7868,7 +7868,7 @@ window.LISTINGS = [
       "Harga paling murah di pasaran (pengiklan) — full loan / zero deposit"
     ],
     "pelan": [],
-    "description": "Residensi Damai di Bandar Teknologi Kajang — unit di Level 12, binaan 818 kaki persegi, 3 bilik tidur dan 2 bilik air serta 2 tempat letak kereta. Hakmilik Freehold, bukan Bumi Lot. Unit sedang disewa (tenanted) — pilihan sesuai untuk pembeli pelaburan yang mahukan pulangan sewa sedia ada. Menurut pengiklan, harga paling murah di pasaran dengan pakej full loan dan zero deposit. Lokasi Bandar Teknologi Kajang dengan akses ke lebuhraya serta kemudahan sekitar Kajang dan Bangi.",
+    "description": "Residensi Damai, Bandar Teknologi Kajang — unit Level 12, 818 kaki persegi, 3 bilik tidur, 2 bilik air, 2 tempat letak kereta. Harga RM290,000 (kira-kira RM355 sekaki persegi), Freehold, bukan Bumi Lot. Unit sedang disewa. Dekat KTM Kajang, UKM, Sungai Chua, dengan akses SILK, LEKAS dan PLUS.",
     "amenities": [
       "Tempat letak kereta",
       "Lif",
@@ -8524,7 +8524,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0139",
-    "title": "Pangsapuri Putra Harmoni Presint 9, Putrajaya — Blok D",
+    "title": "Putra Harmoni Blok D — Pangsapuri Presint 9 Putrajaya Dijual",
     "type": "Pangsapuri",
     "location": "Pangsapuri Putra Harmoni, Presint 9, Putrajaya",
     "state": "Putrajaya",
@@ -8547,7 +8547,7 @@ window.LISTINGS = [
       "Akses mudah melalui Lebuh Perdana Barat, MEX, LDP dan ELITE"
     ],
     "pelan": [],
-    "description": "Pangsapuri Putra Harmoni di Presint 9, Putrajaya — unit Blok D seluas lebih kurang 700 kaki persegi dengan 3 bilik tidur dan 2 bilik air. Lokasinya sangat strategik dalam Presint 9: berhampiran SK Rendah Agama Al Najah, SK Presint 9, Putrajaya Sentral, Hospital Putrajaya, Institut Kanser Negara, IPD Putrajaya dan Alamanda Shopping Mall. Akses mudah melalui Jalan P9 / Lebuh Perdana Barat serta lebuhraya MEX, LDP dan ELITE — sesuai untuk kediaman keluarga atau pelaburan sewa di kawasan Putrajaya.",
+    "description": "Pangsapuri Putra Harmoni, Blok D, Presint 9, Putrajaya — 700 kaki persegi, 3 bilik tidur, 2 bilik air, RM260,000 (kira-kira RM371 sekaki persegi). Akses Lebuh Perdana Barat, MEX, LDP dan ELITE. Berdekatan Putrajaya Sentral, Hospital Putrajaya, Institut Kanser Negara, Alamanda dan SK Presint 9 — pilihan untuk keluarga yang bekerja di pusat pentadbiran kerajaan.",
     "amenities": [
       "Lif",
       "Tempat letak kereta",
@@ -8589,7 +8589,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0140",
-    "title": "Pangsapuri Sutera Bayu, Kajang — Tingkat 8 (Sedang Disewa)",
+    "title": "Pangsapuri Sutera Bayu Kajang — 3 Bilik, Sedang Disewa",
     "type": "Pangsapuri",
     "location": "Pangsapuri Sutera Bayu, Tingkat 8, Kajang",
     "state": "Selangor",
@@ -8613,7 +8613,7 @@ window.LISTINGS = [
       "Yuran penyelenggaraan RM242 sebulan; akses SILK & CKE"
     ],
     "pelan": [],
-    "description": "Pangsapuri Sutera Bayu di Taman Bukit Palma, Kajang — unit tingkat 8 seluas lebih kurang 800 kaki persegi dengan 3 bilik tidur dan 2 bilik air. Harga telah diturunkan daripada RM250,000 kepada RM230,000. Unit dalam keadaan disewa (tenanted), sesuai untuk tujuan pelaburan. Kemudahan termasuk 2 tempat letak kereta (1 berbumbung), tabletop dapur, balkoni, serta kawasan kediaman berpagar dengan pengawal 24 jam; yuran penyelenggaraan RM242 sebulan. Lokasi strategik: 8 km ke stesen MRT Bukit Dukung dan 12 km ke Hospital Kajang, berhampiran sekolah, masjid dan pusat beli-belah (Lotus's Kajang dan Pasaraya CS Kajang). Akses mudah melalui Lebuhraya Kajang SILK dan CKE.",
+    "description": "Pangsapuri Sutera Bayu, Taman Bukit Palma, Kajang — unit tingkat 8, 800 kaki persegi, 3 bilik tidur, 2 bilik air, 2 tempat letak kereta (1 berbumbung). Harga RM230,000 (kira-kira RM287 sekaki persegi), turun dari RM250,000. Freehold, dan unit sedang disewa. Yuran penyelenggaraan RM242 sebulan. 8 km ke stesen MRT Bukit Dukung, 12 km ke Hospital Kajang.",
     "amenities": [
       "2 tempat letak kereta (1 berbumbung)",
       "Balkoni",
@@ -18346,7 +18346,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0308",
-    "title": "Apartment Seri Tanjung Seksyen 7, Bandar Baru Bangi",
+    "title": "Apartment Seri Tanjung Seksyen 7 Bangi — RM195,000",
     "type": "Apartmen",
     "location": "Apartment Seri Tanjung, Seksyen 7, Bandar Baru Bangi, Selangor",
     "state": "Selangor",
@@ -18363,7 +18363,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Apartmen 750 sqft di Apartment Seri Tanjung, Seksyen 7, Bandar Baru Bangi, Selangor dijual pada RM195,000. Hakmilik: Leasehold.",
+    "description": "Apartment Seri Tanjung, Seksyen 7, Bandar Baru Bangi — 750 kaki persegi, 3 bilik tidur, 2 bilik air, RM195,000 (kira-kira RM260 sekaki persegi). Leasehold, bukan Bumi Lot. Harga bawah RM200,000 di Seksyen 7: 1 km ke Pusat Perniagaan Seksyen 7, 3 km ke Econsave, 3.5 km ke PKNS dan Evo Mall.",
     "amenities": [],
     "nearby": [
       "1.0 km to Pusat Perniagaan Seksyen 7 Bandar Baru Bangi",
@@ -31864,7 +31864,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "COA-0554",
-    "title": "Double Storey Terrace House Taman Seri Bangi Seksyen 8 Bandar Baru Bangi",
+    "title": "Taman Seri Bangi Seksyen 8 — Teres 2 Tingkat Dijual",
     "type": "Kediaman",
     "location": "Taman Seri Bangi Seksyen 8 Bandar Baru Bangi",
     "state": "Selangor",
@@ -31881,7 +31881,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Kediaman 1,680 sqft di Taman Seri Bangi Seksyen 8 Bandar Baru Bangi dijual pada RM625,000. Hakmilik: Leasehold. Sekatan: Bumi Lot.",
+    "description": "Rumah teres 2 tingkat, Taman Seri Bangi, Seksyen 8, Bandar Baru Bangi — 5 bilik tidur, 3 bilik air, tanah 1,680 kaki persegi, built-up 1,900 kaki persegi. Harga RM625,000 (kira-kira RM372 sekaki persegi tanah). Leasehold, Bumi Lot.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Taman%20Seri%20Bangi%20Seksyen%208%20Bandar%20Baru%20Bangi",
