@@ -2464,7 +2464,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1czCfGk0lkpEzIImON_Xnm7ujnBbOUBIz=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Apartment Anggerik Villa 2 — RM230,000"
   },
   {
     "tracking": "COA-0046",
@@ -7217,7 +7218,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1K014jg56B7tYqR2qO2XBt-s4T3JtYM_O=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "The Mulia Residence Cyberjaya — Teres 3 Tingkat RM1,350,000"
   },
   {
     "tracking": "COA-0127",
@@ -7490,7 +7492,8 @@ window.LISTINGS = [
     ],
     "video": "",
     "active": true,
-    "booked": true
+    "booked": true,
+    "seo_title": "Kita Impian Cybersouth — Blok B Level 10 untuk Disewa"
   },
   {
     "tracking": "COA-0131",
@@ -8419,7 +8422,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1uZOSgiK2e_fYbXMv1UAkwRqfCI1Whpku=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "The Mulia Residence Cyberjaya — Teres 3 Tingkat RM1,180,000"
   },
   {
     "tracking": "COA-0145",
@@ -12850,7 +12854,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1BiG9WTyvdAAtd6TwslLPrLyJsnvi1iNO=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "2.5 Storey Semi-D Puncak Bangi — RM1,590,000"
   },
   {
     "tracking": "COA-0222",
@@ -14670,7 +14675,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1582kpZFSp0lmHDKCzTNXOC2pRpO2Ps8M=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "2.5 Storey Semi-D Puncak Bangi — RM1,680,000"
   },
   {
     "tracking": "COA-0257",
@@ -15258,7 +15264,7 @@ window.LISTINGS = [
       "CCTV / Alarm System / 2 Autogate"
     ],
     "pelan": [],
-    "description": "Bungalow 10,000 sqft | Built-up 6,000 sqft di Seksyen 2, Bandar Baru Bangi, Selangor dijual pada RM2,200,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Bungalow 10,000 sqft | Built-up 6,000 sqft di Seksyen 2, Bandar Baru Bangi, Selangor dijual pada RM2,200,000.",
     "amenities": [],
     "nearby": [
       "Malls: Kipmall, Bangi Gateway, PKNS Bangi",
@@ -15371,7 +15377,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Bungalow 12,120 sqft | Built-up 5,800 sqft di Mutiara Bangi, Seksyen 2, Bandar Baru Bangi, Selangor dijual pada RM2,100,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Bungalow 12,120 sqft | Built-up 5,800 sqft di Mutiara Bangi, Seksyen 2, Bandar Baru Bangi, Selangor dijual pada RM2,100,000.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Mutiara%20Bangi%2C%20Seksyen%202%2C%20Bandar%20Baru%20Bangi%2C%20Selangor",
@@ -15624,7 +15630,7 @@ window.LISTINGS = [
       "Partially furnished"
     ],
     "pelan": [],
-    "description": "Apartmen 1,006 sqft di PR1MA Presint 11, Putrajaya dijual pada RM450,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Apartmen 1,006 sqft di PR1MA Presint 11, Putrajaya dijual pada RM450,000.",
     "amenities": [
       "24 hours security (with Access Card System)",
       "Surau",
@@ -16018,7 +16024,7 @@ window.LISTINGS = [
       "Fully furnished"
     ],
     "pelan": [],
-    "description": "Servis Apartmen 956 sqft di Savanna Executive Suites, Southville City, Bangi, Selangor dijual pada RM2,200. Hakmilik: Tidak dinyatakan.",
+    "description": "Servis Apartmen 956 sqft di Savanna Executive Suites, Southville City, Bangi, Selangor ditawarkan untuk disewa pada RM2,200 sebulan.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Savanna%20Executive%20Suites%2C%20Southville%20City%2C%20Bangi%2C%20Selangor",
@@ -16116,7 +16122,7 @@ window.LISTINGS = [
       "Block A1 | Level 12 (with lift)"
     ],
     "pelan": [],
-    "description": "Servis Apartmen 956 sqft di Almyra Residence, Bandar Puteri Bangi, Selangor dijual pada RM1,600. Hakmilik: Tidak dinyatakan.",
+    "description": "Servis Apartmen 956 sqft di Almyra Residence, Bandar Puteri Bangi, Selangor ditawarkan untuk disewa pada RM1,600 sebulan.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Almyra%20Residence%2C%20Bandar%20Puteri%20Bangi%2C%20Selangor",
@@ -16266,7 +16272,7 @@ window.LISTINGS = [
       "Gated & guarded"
     ],
     "pelan": [],
-    "description": "Rumah Semi-D Land 40 x 65 (2,600 sqft) | Built-up ~2,780 sqft di Garden Homes, Seksyen 15, Bandar Baru Bangi, Selangor dijual pada RM1,100,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Rumah Semi-D land 40 x 65 (2,600 sqft), built-up ~2,780 sqft di Garden Homes, Seksyen 15, Bandar Baru Bangi, Selangor dijual pada RM1,100,000.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Garden%20Homes%2C%20Seksyen%2015%2C%20Bandar%20Baru%20Bangi%2C%20Selangor",
@@ -17184,7 +17190,7 @@ window.LISTINGS = [
       "dining table"
     ],
     "pelan": [],
-    "description": "Servis Apartmen Tidak dinyatakan di Vista Bangi, Reko, Selangor dijual pada RM2,300. Hakmilik: Tidak dinyatakan.",
+    "description": "Servis Apartmen di Vista Bangi, Reko, Selangor ditawarkan untuk disewa pada RM2,300 sebulan.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Vista%20Bangi%2C%20Reko%2C%20Selangor",
@@ -17392,7 +17398,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1juqsu2qHO-u7qbuCa-A8LQTIVIncZfOO=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Apartment Anggerik Villa 2 — RM240,000"
   },
   {
     "tracking": "COA-0304",
@@ -17524,7 +17531,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1VuBd-Kl97piGOkskD1EovrvAAbLSLm_c=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Apartment Intana Ria Seksyen 7 — RM250,000"
   },
   {
     "tracking": "COA-0306",
@@ -17817,7 +17825,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1g3J1i_K_JuoI81bnnapY6sSx7nyp41SE=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Apartment Intana Ria Seksyen 7 — RM235,000"
   },
   {
     "tracking": "COA-0311",
@@ -19398,7 +19407,7 @@ window.LISTINGS = [
       "Ready to Move In: ASAP"
     ],
     "pelan": [],
-    "description": "Servis Apartmen 1,181 sqft di Southville City, Bangi, Selangor dijual pada RM2,100. Hakmilik: Tidak dinyatakan.",
+    "description": "Servis Apartmen 1,181 sqft di Southville City, Bangi, Selangor ditawarkan untuk disewa pada RM2,100 sebulan.",
     "amenities": [
       "Swimming Pool",
       "Gymnasium",
@@ -19681,7 +19690,7 @@ window.LISTINGS = [
     "jenis": "SEWA",
     "highlights": [],
     "pelan": [],
-    "description": "Kondominium 930 sqft di Kajang 2, Kajang, Selangor dijual pada RM1,300. Hakmilik: Tidak dinyatakan.",
+    "description": "Kondominium 930 sqft di Kajang 2, Kajang, Selangor ditawarkan untuk disewa pada RM1,300 sebulan.",
     "amenities": [
       "Swimming Pool (Adult & Children)",
       "Gymnasium",
@@ -19899,7 +19908,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/18itHqnCzoSkfQFjCKgXygznJfGR-aJR2=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Putra Impian Apartment Vesta View — RM279,000"
   },
   {
     "tracking": "COA-0349",
@@ -20198,7 +20208,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/16meCm240VPSKxss7OFILcX2fzEX-yGIg=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Putra Impian Apartment Vesta View — RM285,000"
   },
   {
     "tracking": "COA-0355",
@@ -20510,7 +20521,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1UeLXRoQR-M27ixs_oE0swHHBK9ZO2u9F=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Putra Impian Apartment Vesta View — RM250,000"
   },
   {
     "tracking": "COA-0360",
@@ -20570,7 +20582,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1coQE1Cxe_DPX7bChi-MkqhZoYEpFZ7f4=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Putra Impian Apartment Vesta View — RM255,000"
   },
   {
     "tracking": "COA-0361",
@@ -21289,7 +21302,7 @@ window.LISTINGS = [
       "Kitchen cabinet & table top."
     ],
     "pelan": [],
-    "description": "Kondominium 1,020 sqft di Tropicana Heights, Kajang, Selangor dijual pada RM295,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Kondominium 1,020 sqft di Tropicana Heights, Kajang, Selangor dijual pada RM295,000.",
     "amenities": [
       "24 hours security.",
       "Gated & guarded.",
@@ -21344,7 +21357,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Servis Apartmen Tidak dinyatakan di Southville City, Bangi, Selangor dijual pada RM370,000. Hakmilik: Freehold.",
+    "description": "Savanna Executive Suites, Southville City, Bangi — servis apartmen dijual pada RM370,000. Hakmilik: Freehold.",
     "amenities": [
       "Swimming Pool",
       "Reflexology Park",
@@ -21378,7 +21391,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1ZBWhHU05AV6f6GJzTJGvoHavrEG6XeoO=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Savanna Executive Suites, Southville City — RM370,000"
   },
   {
     "tracking": "COA-0375",
@@ -21506,7 +21520,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Kondominium 997 sqft di IOI Resort City, Putrajaya, Sepang, Selangor dijual pada RM600,000. Hakmilik: Tidak dinyatakan.",
+    "description": "Kondominium 997 sqft di IOI Resort City, Putrajaya, Sepang, Selangor dijual pada RM600,000.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=IOI%20Resort%20City%2C%20Putrajaya%2C%20Sepang%2C%20Selangor",
@@ -23441,7 +23455,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1bvMbkq1lpcn_SpL4CW8UIm7sazdq7p1E=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Rumah Teres 2 Tingkat Taman Prima Saujana — RM620,000"
   },
   {
     "tracking": "COA-0415",
@@ -23719,7 +23734,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1ZDltkatLXLMAcUTDLmnFzRNU8H8xEIC6=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Rumah Teres 2 Tingkat Taman Prima Saujana — RM640,000"
   },
   {
     "tracking": "COA-0421",
@@ -24520,7 +24536,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1xaqA9tHoAxtqM4uF52M5kSeS5M-SmWch=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Simfoni 1 Bandar Teknologi Kajang — Level 11"
   },
   {
     "tracking": "COA-0435",
@@ -24595,7 +24612,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1z799rm5wJyVAviaWeQVNb7h_s44uAuyF=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "Simfoni 1 Bandar Teknologi Kajang — Level 9"
   },
   {
     "tracking": "COA-0436",
@@ -28219,7 +28237,7 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "highlights": [],
     "pelan": [],
-    "description": "Kediaman 850 sqft di 07/08/2026 dijual pada RM500,000. Hakmilik: Freehold. Sekatan: Open.",
+    "description": "Kediaman 850 sqft di Verdi Eco-Dominiums, Symphony Hills Cyber 9, Cyberjaya dijual pada RM500,000. Hakmilik: Freehold.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=07/08/2026",
@@ -29345,7 +29363,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/10_9wczi1Xd7v_Y5iI46LZeu3fzFa0oK3=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "2 Storey Terrace House — 1,300 sqft, RM595,000"
   },
   {
     "tracking": "COA-0524",
@@ -29389,7 +29408,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1CB_HKNQGH16QzK6OiLNjV4nwAnjzHuhu=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "seo_title": "2 Storey Terrace House — 2,060 sqft, RM1,280,000"
   },
   {
     "tracking": "COA-0525",
