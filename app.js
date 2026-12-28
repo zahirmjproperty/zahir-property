@@ -80,6 +80,9 @@ function mediaHTML(l, link, extra = []) {
   if (l.jenis) badges.push(`<span class="badge badge-${(l.jenis || "jual").toLowerCase()}">${l.jenis}</span>`);
   if (l.status === "BARU") badges.push('<span class="badge badge-baru">BARU</span>');
   if (l.status === "PROMOSI") badges.push('<span class="badge badge-promo">⚡ PROMOSI</span>');
+  // Status tamat — kena nampak pada kad (arahan Zahir 28 Dis 2026: SEWA guna TELAH DISEWAKAN)
+  if (l.sold) badges.push(`<span class="badge badge-sold">🔴 ${isSewa(l) ? "TELAH DISEWAKAN" : "SOLD"}</span>`);
+  if (l.booked) badges.push('<span class="badge badge-booked">🟡 BOOKED</span>');
   badges.push(...extra);
   const inner = img
     ? `<img src="${img}" alt="${l.title}" loading="lazy">`

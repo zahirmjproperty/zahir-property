@@ -90,6 +90,8 @@
     var url = "listing/" + encodeURIComponent(l.tracking) + ".html";
 
     var badges = [];
+    if (l.sold) badges.push('<span class="badge badge-sold">🔴 ' + (isSewa(l) && !isJual(l) ? "TELAH DISEWAKAN" : "SOLD") + '</span>');
+    if (l.booked) badges.push('<span class="badge badge-booked">🟡 BOOKED</span>');
     if (isDual(l)) {
       badges.push('<span class="badge badge-jual">Jual</span>', '<span class="badge badge-sewa">Sewa</span>');
     } else if (isSewa(l)) {

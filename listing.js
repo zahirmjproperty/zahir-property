@@ -161,6 +161,12 @@ function renderDetail(l) {
   if (l.jenis) badges.push(`<span class="badge badge-${(l.jenis || "jual").toLowerCase()}">${l.jenis}</span>`);
   if (l.status === "BARU") badges.push('<span class="badge badge-baru">BARU</span>');
   if (l.status === "PROMOSI") badges.push('<span class="badge badge-promo">⚡ PROMOSI</span>');
+  const sewaSahaja = String(l.jenis || "").toUpperCase() === "SEWA";
+  if (l.sold) badges.push(`<span class="badge badge-sold">🔴 ${sewaSahaja ? "TELAH DISEWAKAN" : "SOLD"}</span>`);
+  if (l.booked) badges.push('<span class="badge badge-booked">🟡 BOOKED</span>');
+  const notisTamat = l.sold
+    ? `<div class="notis-tamat" role="status"><span class="notis-tamat-ikon" aria-hidden="true">⚠️</span><span><strong>${sewaSahaja ? "TELAH DISEWAKAN" : "TELAH SOLD"}</strong> — ${sewaSahaja ? "Unit ini telah disewakan dan tidak lagi tersedia untuk disewa." : "Listing ini telah dijual (SOLD) dan tidak lagi tersedia."} Lihat listing lain yang masih tersedia di senarai kami.</span></div>`
+    : (l.booked ? `<div class="notis-tamat" role="status"><span class="notis-tamat-ikon" aria-hidden="true">⚠️</span><span><strong>BOOKED</strong> — Listing ini sedang ditempah dan belum pasti selesai. Lihat listing lain yang masih tersedia di senarai kami.</span></div>` : "");
   const oldPrice = l.price_old ? `<p class="price-old-line">Harga asal: ${fmt(l.price_old)}</p>` : "";
   const mapSrc = mapEmbed(l);
 
@@ -216,6 +222,7 @@ function renderDetail(l) {
 
   document.getElementById("detailRoot").innerHTML = `
   <article class="detail">
+    ${notisTamat}
     <div class="detail-top">
       <div class="detail-gallery">${galleryHTML(l)}</div>
       <div class="detail-info">

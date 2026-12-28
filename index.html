@@ -1049,6 +1049,10 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
     var jenis = (l.jenis === 'SEWA') ? 'Sewa' : 'Jual';
     var badge = (l.jenis === 'SEWA') ? 'badge-sewa' : 'badge-jual';
     var badgeTeks = (l.jenis === 'SEWA') ? 'Untuk Disewa' : 'Untuk Dijual';
+    // Status tamat — kena nampak pada kad (arahan Zahir 28 Dis 2026: SEWA guna TELAH DISEWAKAN)
+    var lencanaTamat = '';
+    if (l.sold) lencanaTamat = '<span class="badge badge-sold">🔴 ' + ((l.jenis === 'SEWA') ? 'TELAH DISEWAKAN' : 'SOLD') + '</span>';
+    else if (l.booked) lencanaTamat = '<span class="badge badge-booked">🟡 BOOKED</span>';
     var unit = l.unit ? ' · ' + l.unit : '';
     var specs = [];
     if (l.bedrooms) specs.push(ICO.bilik + Number(l.bedrooms) + ' Bilik');
@@ -1064,6 +1068,7 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
         '<img src="' + img + '" alt="' + esc(l.title) + '" loading="lazy" width="640" height="400" ' +
         'onerror="this.onerror=null;this.src=\'' + ganti + '\'">' +
         '<span class="badge ' + badge + '">' + badgeTeks + '</span>' +
+        lencanaTamat +
         refCip +
       '</a>' +
       '<button class="p-fav" type="button" aria-pressed="false" aria-label="Simpan ' + esc(l.title) + '">' +
