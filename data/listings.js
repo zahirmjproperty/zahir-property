@@ -8667,7 +8667,7 @@ window.LISTINGS = [
     "sekatan": "Tidak dinyatakan",
     "bedrooms": 3,
     "bathrooms": 2,
-    "status": "BARU",
+    "status": "DIJUAL",
     "jenis": "SEWA",
     "highlights": [
       "Sewa RM1,550 sebulan — deposit rendah",
@@ -8714,7 +8714,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1KkoPNFla280qAKvzLEya6but0fC59oPm=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "sold": true
   },
   {
     "tracking": "COA-0142",
