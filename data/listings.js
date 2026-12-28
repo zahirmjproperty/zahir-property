@@ -2968,7 +2968,7 @@ window.LISTINGS = [
     "land_area": "-",
     "built_up": "-",
     "tenure": "Leasehold",
-    "sekatan": "Non-Bumi (Open)",
+    "sekatan": "Bumi Lot",
     "bedrooms": 3,
     "bathrooms": 2,
     "status": "BARU",
@@ -2982,7 +2982,7 @@ window.LISTINGS = [
       "Keselamatan 24 jam"
     ],
     "pelan": [],
-    "description": "TURUN HARGA — LBS Skylake Residence, Taman Putra Perdana, Puchong! Unit menghadap LAKEVIEW di Blok A, Tingkat 9 (mid level). 883 sqft, 2+1 bilik & 2 bilik air, 2 parkir, built-in kitchen cabinets. Leasehold (hingga 2120), lot Non-Bumi. Fasiliti premium: kolam renang, gym, futsal court, terrace garden, A/V rooms, gelanggang bola keranjang, bilik snooker & ping pong, keselamatan 24 jam. Berdekatan SMK Putra Perdana, Econsave & Masjid Taman Putra Perdana. Unit kosong — viewing anytime. Hubungi Zahir MJ (012-2310119).",
+    "description": "TURUN HARGA — LBS Skylake Residence, Taman Putra Perdana, Puchong! Unit menghadap LAKEVIEW di Blok A, Tingkat 9 (mid level). 883 sqft, 2+1 bilik & 2 bilik air, 2 parkir, built-in kitchen cabinets. Leasehold (hingga 2120), Bumi Lot. Fasiliti premium: kolam renang, gym, futsal court, terrace garden, A/V rooms, gelanggang bola keranjang, bilik snooker & ping pong, keselamatan 24 jam. Berdekatan SMK Putra Perdana, Econsave & Masjid Taman Putra Perdana. Unit kosong — viewing anytime. Hubungi Zahir MJ (012-2310119).",
     "amenities": [
       "SMK Putra Perdana",
       "Econsave",
@@ -5752,7 +5752,7 @@ window.LISTINGS = [
     "sekatan": "Tidak dinyatakan",
     "bedrooms": 3,
     "bathrooms": 2,
-    "status": "BARU",
+    "status": "DIJUAL",
     "jenis": "SEWA",
     "highlights": [
       "Sewa RM2,500 sebulan — 3 bilik tidur, 2 bilik air di tingkat 38",
@@ -5799,7 +5799,8 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1gQv3-b5XKd18o-F9RczIYFQOdveRG2eg=w1000"
     ],
     "video": "",
-    "active": true
+    "active": true,
+    "sold": true
   },
   {
     "tracking": "COA-0105",
@@ -5995,73 +5996,6 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1-Gm0UR-K_135utYfzUbByXDq-ymr6AGW=w1000",
       "https://lh3.googleusercontent.com/d/1d4Pv1nBcLLJmgY3ynuKgg2-nm4ahNy4h=w1000",
       "https://lh3.googleusercontent.com/d/1yUDNDzM8YYusX0hqSxbjb43kJeDiLNDU=w1000"
-    ],
-    "video": "",
-    "active": true
-  },
-  {
-    "tracking": "COA-0108",
-    "title": "Canopy Hill Condo, Kajang 2 — Fully Furnished 3R1B Blok A (Sewa)",
-    "type": "Kondominium",
-    "location": "Canopy Hill, Kajang 2, Kajang, Selangor",
-    "state": "Selangor",
-    "price": 1400,
-    "price_label": "RM1,400 / bulan",
-    "price_old": null,
-    "land_area": "-",
-    "built_up": "590 sqft",
-    "tenure": "Tidak pasti",
-    "sekatan": "Tidak dinyatakan",
-    "bedrooms": 3,
-    "bathrooms": 1,
-    "status": "BARU",
-    "jenis": "SEWA",
-    "highlights": [
-      "Sewa RM1,400 sebulan — fully furnished, sedia masuk",
-      "3 bilik tidur, 1 bilik air, 590 kaki persegi",
-      "Blok A tingkat 18, 1 tempat letak kereta berbumbung",
-      "Diubah suai kepada 3 bilik + kabinet dapur kemas",
-      "3 unit penghawa dingin, mesin basuh, katil queen + super single + single",
-      "Kemudahan: kolam renang, gym, badminton, surau, kedai & dobi"
-    ],
-    "pelan": [],
-    "description": "Kondominium Canopy Hill di Kajang 2 (berhampiran Bandar Baru Bangi), Selangor untuk disewa pada RM1,400 sebulan. Unit seluas 590 kaki persegi di Blok A, tingkat 18, mempunyai 3 bilik tidur dan 1 bilik air, serta 1 tempat letak kereta berbumbung. Unit disewakan fully furnished — telah diubah suai kepada 3 bilik, lengkap dengan kabinet dapur, 3 unit penghawa dingin, mesin basuh, 1 katil queen, 1 katil super single dan 1 katil single. Deposit sewa 2+1+0.5+TA. Kemudahan kediaman termasuk kolam renang, gym, gelanggang badminton, surau, gelanggang bola keranjang dan futsal, serta kedai 7E, mart, dobi, restoran dan kedai buku di dalam kawasan.",
-    "amenities": [
-      "Fully furnished",
-      "3 unit penghawa dingin",
-      "Kabinet dapur",
-      "Mesin basuh",
-      "Tempat letak kereta berbumbung",
-      "Kolam renang",
-      "Gym",
-      "Badminton / dewan",
-      "Surau",
-      "Basketball & futsal",
-      "Kedai 7E, mart, dobi & restoran"
-    ],
-    "nearby": [
-      "Kajang 2",
-      "Bandar Baru Bangi",
-      "Kajang",
-      "SILK / LEKAS / Grand Saga"
-    ],
-    "map_url": "https://www.google.com/maps/search/?api=1&query=Canopy%20Hill%2C%20Kajang%202%2C%20Kajang%2C%20Selangor",
-    "project": "",
-    "project_name": "",
-    "unit": "",
-    "source": "COA",
-    "date": "2026-09-14",
-    "images": [
-      "https://lh3.googleusercontent.com/d/19nKmpZG79mij1wdSLGwXG_9DXUo2_Wx1=w1000",
-      "https://lh3.googleusercontent.com/d/179kaopNCXiyxkBGQTi0iOnn3CJ7Riut1=w1000",
-      "https://lh3.googleusercontent.com/d/1CbsiijgHw28rkTr--2G23flzkd235Ohm=w1000",
-      "https://lh3.googleusercontent.com/d/1shlqh73Qm_9OYRw4NMLQV5uyL0Wrp8yZ=w1000",
-      "https://lh3.googleusercontent.com/d/1f8TflccSPsSyU1mscJ-YnUsX6p6ai6I3=w1000",
-      "https://lh3.googleusercontent.com/d/11dvXXKBchnrGdjmukt4cF2eaagXH3VwM=w1000",
-      "https://lh3.googleusercontent.com/d/11zoYMRkqzTe81kNtxLlPmcyndQgXpzNi=w1000",
-      "https://lh3.googleusercontent.com/d/1SfAZaYNHMlxk7-U6EqJQgfQiyehxApYL=w1000",
-      "https://lh3.googleusercontent.com/d/1t951ZC2UoUc27gd1oSV7vxePKShaW1Ri=w1000",
-      "https://lh3.googleusercontent.com/d/1hK-H8P4Cfv3x-I7Kb7Y9wP7SAGILRdhs=w1000"
     ],
     "video": "",
     "active": true
@@ -8194,7 +8128,7 @@ window.LISTINGS = [
       "Yuran penyelenggaraan RM242 sebulan; akses SILK & CKE"
     ],
     "pelan": [],
-    "description": "Pangsapuri Sutera Bayu, Taman Bukit Palma, Kajang — unit tingkat 8, 800 kaki persegi, 3 bilik tidur, 2 bilik air, 2 tempat letak kereta (1 berbumbung). Harga RM210,000 (kira-kira RM262 sekaki persegi), turun dari RM250,000. Freehold, dan unit sedang disewa. Yuran penyelenggaraan RM242 sebulan. 8 km ke stesen MRT Bukit Dukung, 12 km ke Hospital Kajang.",
+    "description": "Pangsapuri Sutera Bayu, Taman Bukit Palma, Kajang — unit tingkat 8, 800 kaki persegi, 3 bilik tidur, 2 bilik air, 2 tempat letak kereta (1 berbumbung). Harga RM230,000 (kira-kira RM287 sekaki persegi), turun dari RM250,000. Freehold, dan unit sedang disewa. Yuran penyelenggaraan RM242 sebulan. 8 km ke stesen MRT Bukit Dukung, 12 km ke Hospital Kajang.",
     "amenities": [
       "2 tempat letak kereta (1 berbumbung)",
       "Balkoni",
@@ -34133,6 +34067,73 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1lSCMFgyKfbz5TJQjuz3Zp6Sxr2_J1XVH=w1000",
       "https://lh3.googleusercontent.com/d/1gSwmj671YvEjXBsuDKi5xmmrbdffrGBb=w1000",
       "https://lh3.googleusercontent.com/d/1D4BxpygAq3SlxYTta081_EGljk2S_xrq=w1000"
+    ],
+    "video": "",
+    "active": false
+  },
+  {
+    "tracking": "COA-0108",
+    "title": "Canopy Hill Condo, Kajang 2 — Fully Furnished 3R1B Blok A (Sewa)",
+    "type": "Kondominium",
+    "location": "Canopy Hill, Kajang 2, Kajang, Selangor",
+    "state": "Selangor",
+    "price": 1400,
+    "price_label": "RM1,400 / bulan",
+    "price_old": null,
+    "land_area": "-",
+    "built_up": "590 sqft",
+    "tenure": "Tidak pasti",
+    "sekatan": "Tidak dinyatakan",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "status": "BARU",
+    "jenis": "SEWA",
+    "highlights": [
+      "Sewa RM1,400 sebulan — fully furnished, sedia masuk",
+      "3 bilik tidur, 1 bilik air, 590 kaki persegi",
+      "Blok A tingkat 18, 1 tempat letak kereta berbumbung",
+      "Diubah suai kepada 3 bilik + kabinet dapur kemas",
+      "3 unit penghawa dingin, mesin basuh, katil queen + super single + single",
+      "Kemudahan: kolam renang, gym, badminton, surau, kedai & dobi"
+    ],
+    "pelan": [],
+    "description": "Kondominium Canopy Hill di Kajang 2 (berhampiran Bandar Baru Bangi), Selangor untuk disewa pada RM1,400 sebulan. Unit seluas 590 kaki persegi di Blok A, tingkat 18, mempunyai 3 bilik tidur dan 1 bilik air, serta 1 tempat letak kereta berbumbung. Unit disewakan fully furnished — telah diubah suai kepada 3 bilik, lengkap dengan kabinet dapur, 3 unit penghawa dingin, mesin basuh, 1 katil queen, 1 katil super single dan 1 katil single. Deposit sewa 2+1+0.5+TA. Kemudahan kediaman termasuk kolam renang, gym, gelanggang badminton, surau, gelanggang bola keranjang dan futsal, serta kedai 7E, mart, dobi, restoran dan kedai buku di dalam kawasan.",
+    "amenities": [
+      "Fully furnished",
+      "3 unit penghawa dingin",
+      "Kabinet dapur",
+      "Mesin basuh",
+      "Tempat letak kereta berbumbung",
+      "Kolam renang",
+      "Gym",
+      "Badminton / dewan",
+      "Surau",
+      "Basketball & futsal",
+      "Kedai 7E, mart, dobi & restoran"
+    ],
+    "nearby": [
+      "Kajang 2",
+      "Bandar Baru Bangi",
+      "Kajang",
+      "SILK / LEKAS / Grand Saga"
+    ],
+    "map_url": "https://www.google.com/maps/search/?api=1&query=Canopy%20Hill%2C%20Kajang%202%2C%20Kajang%2C%20Selangor",
+    "project": "",
+    "project_name": "",
+    "unit": "",
+    "source": "COA",
+    "date": "2026-09-14",
+    "images": [
+      "https://lh3.googleusercontent.com/d/19nKmpZG79mij1wdSLGwXG_9DXUo2_Wx1=w1000",
+      "https://lh3.googleusercontent.com/d/179kaopNCXiyxkBGQTi0iOnn3CJ7Riut1=w1000",
+      "https://lh3.googleusercontent.com/d/1CbsiijgHw28rkTr--2G23flzkd235Ohm=w1000",
+      "https://lh3.googleusercontent.com/d/1shlqh73Qm_9OYRw4NMLQV5uyL0Wrp8yZ=w1000",
+      "https://lh3.googleusercontent.com/d/1f8TflccSPsSyU1mscJ-YnUsX6p6ai6I3=w1000",
+      "https://lh3.googleusercontent.com/d/11dvXXKBchnrGdjmukt4cF2eaagXH3VwM=w1000",
+      "https://lh3.googleusercontent.com/d/11zoYMRkqzTe81kNtxLlPmcyndQgXpzNi=w1000",
+      "https://lh3.googleusercontent.com/d/1SfAZaYNHMlxk7-U6EqJQgfQiyehxApYL=w1000",
+      "https://lh3.googleusercontent.com/d/1t951ZC2UoUc27gd1oSV7vxePKShaW1Ri=w1000",
+      "https://lh3.googleusercontent.com/d/1hK-H8P4Cfv3x-I7Kb7Y9wP7SAGILRdhs=w1000"
     ],
     "video": "",
     "active": false
